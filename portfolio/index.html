@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Portfolio</title>
+  <meta name="description" content="">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="nav-wrap" id="navWrap">
+    <nav class="nav" aria-label="Main">
+      <a href="#top" class="brand" id="brandName">Portfolio</a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li id="workNavItem"><a href="#work" class="nav-link" id="workNav"></a></li>
+          <li id="skillsNavItem"><a href="#skills" class="nav-link" id="skillsNav"></a></li>
+          <li id="expNavItem"><a href="#experience" class="nav-link" id="expNav"></a></li>
+        </ul>
+        <a href="#contact" class="btn btn-dark btn-sm" id="navContact"></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero band-grey">
+      <div class="container hero-grid">
+
+        <div class="hero-copy reveal">
+          <span class="badge" id="heroBadge" hidden><i class="dot"></i><span id="heroBadgeText"></span></span>
+
+          <h1 id="heroHeadline"></h1>
+          <p class="lead" id="heroIntro"></p>
+
+          <div class="hero-actions">
+            <a class="btn btn-dark" id="heroBtnPrimary" href="#work"></a>
+            <a class="btn btn-light" id="heroBtnSecondary" href="#"></a>
+          </div>
+        </div>
+
+        <aside class="hero-side reveal" data-delay="1">
+
+          <div class="avatar" id="avatar">
+            <svg viewBox="0 0 64 64" class="avatar-icon" aria-hidden="true">
+              <circle cx="32" cy="24" r="10" />
+              <path d="M14 54c0-9.94 8.06-18 18-18s18 8.06 18 18" />
+            </svg>
+            <span class="avatar-note">Your photo here</span>
+          </div>
+
+
+          <div class="stats" id="heroStats"></div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section band-grey" id="work">
+      <div class="container">
+
+        <header class="section-head reveal">
+          <p class="eyebrow" id="workEyebrow"></p>
+          <h2 id="workTitle"></h2>
+          <p class="section-sub" id="workSubtitle"></p>
+        </header>
+
+        <div class="cards-3" id="workList"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section band-white" id="skills">
+      <div class="container">
+
+        <header class="section-head tight reveal">
+          <p class="eyebrow" id="skillsEyebrow"></p>
+          <h2 id="skillsTitle"></h2>
+        </header>
+
+        <div class="cards-4" id="skillsList"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section band-grey" id="experience">
+      <div class="container">
+
+        <div class="exp-grid" id="expGrid">
+
+          <header class="section-head reveal">
+            <p class="eyebrow" id="expEyebrow"></p>
+            <h2 id="expTitle"></h2>
+            <p class="section-sub" id="expSubtitle"></p>
+          </header>
+
+          <ol class="timeline reveal" data-delay="1" id="expList"></ol>
+
+        </div>
+
+        <!-- Contact -->
+        <div class="contact reveal" id="contact">
+          <p class="eyebrow eyebrow-light" id="contactEyebrow"></p>
+          <h2 id="contactTitle"></h2>
+          <p class="contact-sub" id="contactSubtitle"></p>
+
+          <a href="#" class="btn btn-light btn-pill" id="emailBtn" data-email=""></a>
+
+          <div class="contact-links" id="contactLinks"></div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> <span id="footerName"></span> <span id="footerNote"></span></p>
+      <a href="#top" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p style="padding:24px;text-align:center">This page needs JavaScript turned on to show its content.</p>
+  </noscript>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
